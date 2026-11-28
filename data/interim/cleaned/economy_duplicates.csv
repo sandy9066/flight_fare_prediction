@@ -1,0 +1,7 @@
+date,airline,ch_code,num_code,dep_time,from,time_taken,stop,arr_time,to,price
+14-02-2022,Air India,AI,807,17:20,Delhi,15h 15m,"1-stop
+												
+												",08:35,Mumbai,"12,150"
+13-03-2022,Air India,AI,475,13:00,Delhi,24h 35m,"1-stop
+												
+												",13:35,Mumbai,"4,780"

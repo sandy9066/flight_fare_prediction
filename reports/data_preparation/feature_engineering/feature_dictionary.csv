@@ -1,0 +1,45 @@
+feature,data_type,role,description,missing_count,unique_values
+date,str,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,49
+airline,string,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,8
+ch_code,string,Potentially redundant categorical feature,Source airline code. Potentially redundant with airline; evaluate before model inclusion.,0,8
+num_code,int64,Identifier - exclude by default,Source flight identifier. Retain for investigation; exclude from default predictors.,0,1255
+dep_time,str,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,251
+from,string,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,6
+time_taken,str,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,483
+stop,string,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,40
+arr_time,str,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,266
+to,string,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,6
+price,str,Target-related metadata,Original source field or engineered variable; assess suitability during feature selection.,0,12165
+travel_date_clean,str,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,49
+departure_time_clean,str,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,251
+arrival_time_clean,str,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,266
+duration_minutes,float64,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,479
+stop_count,int64,Candidate feature or source field,"Stop category: 0, 1, or 2 (2 means 2+).",0,3
+stopover_locations,str,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,292933,37
+price_numeric,int64,Target,Target variable: ticket fare in the original currency.,0,12165
+travel_year,int32,Candidate feature or source field,Year of the scheduled travel date.,0,1
+travel_month,int32,Candidate feature or source field,Month of the scheduled travel date.,0,2
+travel_day,int32,Candidate feature or source field,Day of the month.,0,31
+travel_weekday,int32,Candidate feature or source field,"Day of the week, Monday = 0.",0,7
+is_weekend,int8,Candidate feature or source field,Indicates Saturday or Sunday.,0,2
+weekday_sin,float64,Candidate feature or source field,Cyclical representation of weekday.,0,7
+weekday_cos,float64,Candidate feature or source field,Cyclical representation of weekday.,0,7
+month_sin,float64,Candidate feature or source field,Cyclical representation of month.,0,2
+month_cos,float64,Candidate feature or source field,Cyclical representation of month.,0,2
+departure_minutes,int64,Candidate feature or source field,Departure time in minutes after midnight.,0,251
+departure_hour,int64,Candidate feature or source field,"Departure hour, from 0 to 23.",0,24
+arrival_minutes,int64,Candidate feature or source field,Arrival time in minutes after midnight.,0,266
+arrival_hour,int64,Candidate feature or source field,"Arrival hour, from 0 to 23.",0,24
+departure_time_sin,float64,Candidate feature or source field,Cyclical representation of departure time.,0,225
+departure_time_cos,float64,Candidate feature or source field,Cyclical representation of departure time.,0,238
+arrival_time_sin,float64,Candidate feature or source field,Cyclical representation of arrival time.,0,244
+arrival_time_cos,float64,Candidate feature or source field,Cyclical representation of arrival time.,0,247
+route,string,Candidate feature or source field,Combination of origin and destination.,0,30
+route_direction,string,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,30
+same_origin_destination,int8,Candidate feature or source field,Original source field or engineered variable; assess suitability during feature selection.,0,1
+duration_hours,float64,Candidate feature or source field,Flight duration converted to hours.,0,479
+log_duration,float64,Candidate feature or source field,Natural log of one plus duration in minutes.,0,479
+stop_category,string,Candidate feature or source field,Categorical representation of stop count.,0,3
+has_stop,int8,Candidate feature or source field,Indicates whether the flight has at least one stop.,0,2
+multiple_stops,int8,Candidate feature or source field,Indicates two or more stops.,0,2
+cabin_class,str,Target-related metadata,Business or Economy dataset category.,0,2

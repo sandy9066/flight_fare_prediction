@@ -1,0 +1,66 @@
+{
+  "status": "completed",
+  "selected_configurations": {
+    "business": {
+      "model": "Random Forest Regression",
+      "feature_configuration": "baseline",
+      "split_strategy": "chronological",
+      "test_rows": 9418,
+      "transformed_columns": 22,
+      "grouped_features": 11,
+      "baseline_test_metrics": {
+        "mae": 3209.8109301870672,
+        "rmse": 5038.349863806878,
+        "r2": 0.8359256873643385
+      },
+      "model_file": "models/corrected_final_selected/business__chronological__baseline__random_forest_regression.joblib",
+      "test_input_directory": "data/processed/corrected_model_inputs/chronological/business/baseline/tree_unscaled"
+    },
+    "economy": {
+      "model": "Decision Tree Regression",
+      "feature_configuration": "date_enhanced",
+      "split_strategy": "chronological",
+      "test_rows": 21363,
+      "transformed_columns": 29,
+      "grouped_features": 12,
+      "baseline_test_metrics": {
+        "mae": 756.8072531483314,
+        "rmse": 1257.3862649903485,
+        "r2": 0.577946035011405
+      },
+      "model_file": "models/corrected_final_selected/economy__chronological__date_enhanced__decision_tree_regression.joblib",
+      "test_input_directory": "data/processed/corrected_model_inputs/chronological/economy/date_enhanced/tree_unscaled"
+    },
+    "combined": {
+      "model": "Random Forest Regression",
+      "feature_configuration": "date_enhanced",
+      "split_strategy": "chronological",
+      "test_rows": 30781,
+      "transformed_columns": 31,
+      "grouped_features": 13,
+      "baseline_test_metrics": {
+        "mae": 1532.546552116436,
+        "rmse": 3043.239392544844,
+        "r2": 0.9818796556121033
+      },
+      "model_file": "models/corrected_final_selected/combined__chronological__date_enhanced__random_forest_regression.joblib",
+      "test_input_directory": "data/processed/corrected_model_inputs/chronological/combined/date_enhanced/tree_unscaled"
+    }
+  },
+  "configurations_completed": 3,
+  "grouped_impurity_rows": 36,
+  "transformed_impurity_rows": 82,
+  "permutation_rows": 36,
+  "permutation_repeats_per_feature": 10,
+  "random_state": 42,
+  "test_data_used_for_interpretation_only": true,
+  "models_retrained": false,
+  "preprocessing_refitted": false,
+  "outputs": {
+    "grouped_impurity": "reports/corrected_v2/tables/corrected_tree_impurity_importance.csv",
+    "transformed_impurity": "reports/corrected_v2/tables/corrected_tree_impurity_transformed_columns.csv",
+    "permutation": "reports/corrected_v2/tables/corrected_permutation_feature_importance.csv",
+    "comparison": "reports/corrected_v2/tables/corrected_feature_importance_comparison.csv",
+    "report": "reports/corrected_v2/corrected_feature_importance_report.md"
+  }
+}

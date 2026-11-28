@@ -1,0 +1,4 @@
+dataset,source_rows,engineered_rows,source_columns,engineered_columns,target_missing,output_file
+business,93487,93487,18.0,44,0,data/engineered/business_engineered.csv
+economy,206772,206772,18.0,44,0,data/engineered/economy_engineered.csv
+combined,300259,300259,,44,0,data/engineered/combined_engineered.csv

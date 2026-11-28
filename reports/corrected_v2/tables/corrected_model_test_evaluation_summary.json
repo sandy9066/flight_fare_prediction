@@ -1,0 +1,35 @@
+{
+  "evaluation": "corrected_chronological_holdout_test",
+  "selected_models": {
+    "business": {
+      "configuration": "baseline",
+      "model_name": "Random Forest Regression",
+      "model_filename": "business__chronological__baseline__random_forest_regression.joblib",
+      "input_variant": "tree_unscaled"
+    },
+    "economy": {
+      "configuration": "date_enhanced",
+      "model_name": "Decision Tree Regression",
+      "model_filename": "economy__chronological__date_enhanced__decision_tree_regression.joblib",
+      "input_variant": "tree_unscaled"
+    },
+    "combined": {
+      "configuration": "date_enhanced",
+      "model_name": "Random Forest Regression",
+      "model_filename": "combined__chronological__date_enhanced__random_forest_regression.joblib",
+      "input_variant": "tree_unscaled"
+    }
+  },
+  "models_attempted": 3,
+  "completed": 3,
+  "failed": 0,
+  "test_data_used_for_model_selection": false,
+  "models_refitted": false,
+  "preprocessors_refitted": false,
+  "results_file": "reports/corrected_v2/tables/corrected_model_test_evaluation_results.csv",
+  "prediction_files": [
+    "reports/corrected_v2/tables/corrected_test_predictions_business_baseline.csv",
+    "reports/corrected_v2/tables/corrected_test_predictions_economy_date_enhanced.csv",
+    "reports/corrected_v2/tables/corrected_test_predictions_combined_date_enhanced.csv"
+  ]
+}

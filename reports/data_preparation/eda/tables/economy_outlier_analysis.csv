@@ -1,0 +1,4 @@
+feature,minimum,maximum,Q1,Q3,IQR,lower_bound,upper_bound,outlier_count,outlier_percentage
+price_numeric,1105.0,42349.0,4173.0,7746.0,3573.0,-1186.5,13105.5,13750,6.64983653492736
+duration_minutes,50.0,2990.0,375.0,915.0,540.0,-435.0,1725.0,2652,1.2825721084092623
+stop_count,0.0,2.0,1.0,1.0,0.0,1.0,1.0,40147,19.416071808562087

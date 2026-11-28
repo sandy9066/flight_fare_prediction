@@ -1,0 +1,10 @@
+dataset,split,rows,row_percentage,unique_dates,start_date,end_date,target_min,target_median,target_max,output_file
+business,train,64193,68.67,34,2022-02-11,2022-03-16,12000,53440.0,123071,data/processed/splits/business_train.csv
+business,validation,13940,14.91,7,2022-03-17,2022-03-23,12000,52715.0,105638,data/processed/splits/business_validation.csv
+business,test,15354,16.42,8,2022-03-24,2022-03-31,12000,52715.0,102648,data/processed/splits/business_test.csv
+economy,train,140434,67.92,34,2022-02-11,2022-03-16,1105,6133.0,42349,data/processed/splits/economy_train.csv
+economy,validation,31495,15.23,7,2022-03-17,2022-03-23,1105,4873.0,26957,data/processed/splits/economy_validation.csv
+economy,test,34843,16.85,8,2022-03-24,2022-03-31,1105,4502.0,21822,data/processed/splits/economy_test.csv
+combined,train,204627,68.15,34,2022-02-11,2022-03-16,1105,8988.0,123071,data/processed/splits/combined_train.csv
+combined,validation,45435,15.13,7,2022-03-17,2022-03-23,1105,6082.0,105638,data/processed/splits/combined_validation.csv
+combined,test,50197,16.72,8,2022-03-24,2022-03-31,1105,5939.0,102648,data/processed/splits/combined_test.csv

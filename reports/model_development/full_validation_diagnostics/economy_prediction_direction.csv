@@ -1,0 +1,4 @@
+prediction_direction,observations
+Overprediction,17974
+Underprediction,8470
+Exact prediction,5051

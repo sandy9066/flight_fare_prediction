@@ -1,0 +1,5 @@
+airline,Dataset,Feature_Configuration,Model,Analysis_Dimension,Observations,MAE,RMSE,Mean_Residual,Median_Absolute_Error,Underprediction_Rate_Pct,Overprediction_Rate_Pct,Exact_Prediction_Rate_Pct,Meets_Minimum_Group_Size,Small_Group_Warning,source_city,destination_city,stop_count,duration_group,cabin_class,travel_date
+,business,baseline,Random Forest Regression,cabin_class,9418,3209.810930187067,5038.349863806878,-1267.5157689691882,1964.2491955140504,24.166489700573372,75.31322998513484,0.5202803142917817,True,,,,,,Business,
+,economy,date_enhanced,Decision Tree Regression,cabin_class,21363,756.8072531483314,1257.3862649903485,-190.74825848906892,459.67164179104475,31.470299115292793,57.370219538454336,11.159481346252868,True,,,,,,Economy,
+,combined,date_enhanced,Random Forest Regression,cabin_class,9418,3215.410268472207,5225.31026217482,-507.6045886782706,1705.0072828647462,34.23232108727968,64.89700573370142,0.8706731790189,True,,,,,,Business,
+,combined,date_enhanced,Random Forest Regression,cabin_class,21363,790.6465155748149,1143.3023495196019,-308.3482184160639,577.8116819679863,28.848944436642793,70.99190188643917,0.15915367691803584,True,,,,,,Economy,

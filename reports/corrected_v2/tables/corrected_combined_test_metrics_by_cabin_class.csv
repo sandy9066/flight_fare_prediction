@@ -1,0 +1,3 @@
+Dataset,Feature_Configuration,Model,Cabin_Class,Test_Rows,MAE,RMSE,R2,Median_Absolute_Error
+combined,date_enhanced,Random Forest Regression,Business,9418,3215.410268472207,5225.31026217482,0.8235229988400163,1705.0072828647462
+combined,date_enhanced,Random Forest Regression,Economy,21363,790.6465155748149,1143.3023495196019,0.6510583964805567,577.8116819679863

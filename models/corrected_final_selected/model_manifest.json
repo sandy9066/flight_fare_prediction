@@ -1,0 +1,50 @@
+{
+  "selection_status": "PROVISIONAL_PENDING_TEST_EVALUATION",
+  "selection_method": "Lowest validation RMSE among completed chronological validation experiments, comparing all algorithms and both feature configurations within each dataset.",
+  "validation_source": "reports/corrected_v2/tables/model_validation_results.csv",
+  "test_data_used_for_selection": false,
+  "selected_models": [
+    {
+      "dataset": "business",
+      "split_strategy": "chronological",
+      "feature_configuration": "baseline",
+      "model": "Random Forest Regression",
+      "validation_mae": 2335.6363705319873,
+      "validation_rmse": 3657.7175797216605,
+      "validation_r2": 0.9097162655222154,
+      "training_rows": 74110,
+      "validation_rows": 9959,
+      "features": 22,
+      "source_model_file": "models/corrected_validation_models/business__chronological__baseline__random_forest_regression.joblib",
+      "selected_model_file": "models/corrected_final_selected/business__chronological__baseline__random_forest_regression.joblib"
+    },
+    {
+      "dataset": "combined",
+      "split_strategy": "chronological",
+      "feature_configuration": "date_enhanced",
+      "model": "Random Forest Regression",
+      "validation_mae": 1295.3216669008364,
+      "validation_rmse": 2474.958822777445,
+      "validation_r2": 0.9881298665938355,
+      "training_rows": 236997,
+      "validation_rows": 32477,
+      "features": 31,
+      "source_model_file": "models/corrected_validation_models/combined__chronological__date_enhanced__random_forest_regression.joblib",
+      "selected_model_file": "models/corrected_final_selected/combined__chronological__date_enhanced__random_forest_regression.joblib"
+    },
+    {
+      "dataset": "economy",
+      "split_strategy": "chronological",
+      "feature_configuration": "date_enhanced",
+      "model": "Decision Tree Regression",
+      "validation_mae": 660.9719972987793,
+      "validation_rmse": 1129.9324657937407,
+      "validation_r2": 0.6776251935861712,
+      "training_rows": 162887,
+      "validation_rows": 22518,
+      "features": 29,
+      "source_model_file": "models/corrected_validation_models/economy__chronological__date_enhanced__decision_tree_regression.joblib",
+      "selected_model_file": "models/corrected_final_selected/economy__chronological__date_enhanced__decision_tree_regression.joblib"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Dataset,Split_Strategy,Feature_Configuration,Model,Training_Rows,Validation_Rows,Features,MAE,RMSE,R2,Fit_Seconds,Prediction_Seconds,Model_File,Status
+business,chronological,baseline,Random Forest Regression,74110,9959,22,2335.6363705319873,3657.7175797216605,0.9097162655222154,25.647,0.033,models/corrected_validation_models/business__chronological__baseline__random_forest_regression.joblib,COMPLETED
+combined,chronological,date_enhanced,Random Forest Regression,236997,32477,31,1295.3216669008364,2474.958822777445,0.9881298665938355,170.679,0.075,models/corrected_validation_models/combined__chronological__date_enhanced__random_forest_regression.joblib,COMPLETED
+economy,chronological,date_enhanced,Decision Tree Regression,162887,22518,29,660.9719972987793,1129.9324657937407,0.6776251935861712,5.248,0.002,models/corrected_validation_models/economy__chronological__date_enhanced__decision_tree_regression.joblib,COMPLETED

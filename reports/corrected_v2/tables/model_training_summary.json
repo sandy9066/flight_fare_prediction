@@ -1,0 +1,47 @@
+{
+  "experiments_completed": 36,
+  "datasets": [
+    "business",
+    "economy",
+    "combined"
+  ],
+  "split_strategies": [
+    "random",
+    "chronological"
+  ],
+  "feature_configurations": [
+    "baseline",
+    "date_enhanced"
+  ],
+  "models": [
+    "Linear Regression",
+    "Decision Tree Regression",
+    "Random Forest Regression"
+  ],
+  "test_data_used": false,
+  "selection_metric": "Validation RMSE",
+  "random_forest_parameters": {
+    "n_estimators": 60,
+    "max_depth": 16,
+    "min_samples_split": 10,
+    "min_samples_leaf": 5,
+    "max_features": 0.8,
+    "max_samples": 0.8,
+    "bootstrap": true,
+    "n_jobs": 2,
+    "random_state": 42
+  },
+  "decision_tree_parameters": {
+    "max_depth": 18,
+    "min_samples_split": 10,
+    "min_samples_leaf": 5,
+    "random_state": 42
+  },
+  "notes": [
+    "Only training and validation data were loaded.",
+    "The test split was not loaded, evaluated, or used for model selection.",
+    "Linear Regression used the linear_scaled preprocessing output.",
+    "Tree models used the tree_unscaled preprocessing output.",
+    "Validation metrics are for model comparison, not final generalisation claims."
+  ]
+}

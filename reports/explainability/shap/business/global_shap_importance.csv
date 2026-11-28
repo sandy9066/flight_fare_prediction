@@ -1,0 +1,29 @@
+Feature,Mean_Absolute_SHAP
+numeric__duration_minutes,3658.423602062954
+categorical__airline_Air India,2125.027372736619
+categorical__airline_Vistara,1893.9570740874526
+categorical__from_Hyderabad,805.4021381077142
+numeric__arrival_time_sin,784.2137403739952
+numeric__arrival_time_cos,780.3893851532949
+categorical__to_Mumbai,742.5152379959087
+numeric__departure_time_sin,726.6194871338562
+numeric__departure_time_cos,710.4375626118822
+categorical__from_Delhi,651.1248472458179
+categorical__to_Kolkata,648.6089814691385
+categorical__to_Delhi,638.2015005112869
+numeric__month_sin,497.6027324320493
+categorical__to_Bangalore,491.89048435788914
+categorical__stop_category_Non-stop,486.0094255825624
+categorical__to_Hyderabad,467.8142402912844
+numeric__month_cos,449.60896453277013
+categorical__from_Kolkata,444.460982780577
+categorical__from_Bangalore,422.45372548657525
+categorical__from_Mumbai,402.00154730145044
+numeric__weekday_sin,282.19576812642936
+categorical__stop_category_One stop,275.2576691837047
+numeric__stop_count,259.45764000705566
+categorical__to_Chennai,169.46702977017412
+categorical__from_Chennai,164.84982567882253
+numeric__weekday_cos,140.91478830484323
+numeric__is_weekend,135.7557297601843
+categorical__stop_category_Two or more stops,93.05955608570852

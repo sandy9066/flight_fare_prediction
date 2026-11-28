@@ -1,0 +1,46 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Generated engineered datasets
+data/engineered/
+
+# Unnecessary processed splits
+data/processed/splits/
+data/processed/random/
+
+# Experimental and obsolete models
+models/business/
+models/combined/
+models/economy/
+
+# Temporary files
+*.log
+.pytest_cache/
+.ipynb_checkpoints/
+
+data/processed/corrected_splits/random/
+
+# Backup and temporary files
+*.bak
+*.backup
+*~
+*.tmp

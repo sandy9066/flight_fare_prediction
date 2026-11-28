@@ -1,0 +1,4 @@
+Dataset,Feature_Configuration,Model,Rows,row_count,actual_fare,travel_date,cabin_class,sequential_split_row_id,Overall_Pass
+business,baseline,Random Forest Regression,9418,True,True,True,True,True,True
+economy,date_enhanced,Decision Tree Regression,21363,True,True,True,True,True,True
+combined,date_enhanced,Random Forest Regression,30781,True,True,True,True,True,True
